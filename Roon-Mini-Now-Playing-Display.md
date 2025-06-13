@@ -99,3 +99,4 @@ Edit config.json to add your weather API key (openweathermaps.org)
     source venv/bin/activate
     python3 roon_display.py
 
+When you run the script, don't forget to head over to your Roon app and Enable the Extension in the settings, otherwise you will not get any now playing information.
